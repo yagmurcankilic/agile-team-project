@@ -8,6 +8,7 @@ Permettre aux étudiants de s'inscrire à un événement disposant de places et 
 - Chaque inscription valide décrémente le compteur de places restantes.
 - Lorsque le nombre de places atteint 0, l'événement passe en statut complet et aucune nouvelle inscription n'est acceptée.
 - Un message clair informe l'utilisateur du succès ou du blocage de l'inscription.
+- La validité de l'adresse e-mail de l'étudiant est vérifiée avant de confirmer l'inscription.
 
 ## Critères d'acceptation vérifiés
 - Un bouton « S'inscrire » est visible s'il reste des places disponibles.
