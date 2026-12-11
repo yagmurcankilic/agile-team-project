@@ -9,3 +9,5 @@ Permettre aux organisateurs de publier des événements sur CampusConnect et aux
 
 ## Jira Project
 Lien vers le projet Jira : https://efrei-team-lfy8lqg8.atlassian.net/jira/software/projects/SCRUM/boards/1?filter=&groupBy=none
+
+Testıng jıra connectıon
